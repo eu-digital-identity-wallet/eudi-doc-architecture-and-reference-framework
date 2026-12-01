@@ -173,6 +173,7 @@ nav:
       - discussion-topics/g-zero-knowledge-proof.md
       - discussion-topics/h-transaction-logs-kept-by-the-wallet.md
       - discussion-topics/i-natural-person-representing-another-natural-person.md
+      - discussion-topics/i-rr-natural-person-representing-another-natural-person.md
       - discussion-topics/j-wallet-to-wallet-interactions.md
       - discussion-topics/j-rr-wallet-to-wallet-interactions.md
       - discussion-topics/k-combined-presentation-of-attestations.md
