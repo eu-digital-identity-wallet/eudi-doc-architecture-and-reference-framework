@@ -123,9 +123,9 @@ The mentioned implementing act referred to in Article 24 (2) (b) contains the fo
 >> (e) the technical specifications, including compatibility with the European Digital Identity Wallet as provided for in Regulation (EU) 2024/1183, as well as the taxonomy and the multilingual template for the digital EU power of attorney referred to in Article 16c;
 >> the technical specifications and detailed list of data defining the verification referred to in Article 16e(1), point (b).
 >> 
->> The Commission shall adopt the implementing acts referred to in the first subparagraph by **31 July 2026**. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 164(2).’
+>> The Commission shall adopt the implementing acts referred to in the first subparagraph by **31 July 2026**. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 164(2).
 
->**ToDo:** What is the status of the mentioned implementing act which was scheduled for **31 July 2026**?.
+>**ToDo:** What is the status of the mentioned implementing act which was scheduled for **31 July 2026**?
 
 ### 2.2 Related Work
 
@@ -150,7 +150,7 @@ a draft for other Power of Attorneys [[RB-EU-PoX](https://github.com/webuild-con
 There are existing system for electronic mandates in Finland [e-Authorizations](https://www.suomi.fi/e-authorizations) and 
 the [Vollmachtenservice](https://www.bundeskanzleramt.gv.at/agenda/digitalisierung/vollmachtenservice.html) in Austria for example.    
 Furthermore the Estonian Prime Minister has recently announced that Estonia is working on a national law for 
-the authorization of AI agents [[EE-PM](https://valitsus.ee/en/news/prime-minister-michal-estonia-become-first-country-create-digital-identities-ai-agents)] 
+the authorisation of AI agents [[EE-PM](https://valitsus.ee/en/news/prime-minister-michal-estonia-become-first-country-create-digital-identities-ai-agents)] 
 and a corresponding innovation project [[EE-RR/A](https://www.ria.ee/en/state-information-system/artificial-intelligence/reason-reserve-aruait)] has 
 been started at the Estonian Information System Authority (RIA). 
 
@@ -194,7 +194,7 @@ which is used in the corresponding
 [[EPC222-07](https://www.europeanpaymentscouncil.eu/document-library/rulebooks/2025-sepa-direct-debit-business-business-rulebook-version-1-2)] SEPA Direct Debit scheme in which the mandate is issued and signed 
 by the debtor and handed over to the relying party, which acts as creditor and withdraws the amount stated in the mandate from the bank account of the debtor.     
 
-### 3.5 Authorized representatives for the European Business Wallet
+### 3.5 Authorised representatives for the European Business Wallet
 
 The Draft [[COM(2025) 838 final](https://eur-lex.europa.eu/legal-content/en/TXT/?uri=COM%3A2025%3A838%3AFIN)] of the
 Proposed Regulation on the European Business Wallet includes the following definitions in its Article 3:
@@ -211,7 +211,7 @@ Proposed Regulation on the European Business Wallet includes the following defin
 
 **TBD:** Is this part of the scope?
 
-### 3.6 Authorizations for AI-Agents
+### 3.6 Authorisations for AI-Agents
 
 **TBD:** Is this part of the scope?
 
@@ -251,12 +251,12 @@ applicable national and European legislation. For certain use cases (e.g., paren
 relationships), the attestation provider should be able to retrieve the relevant
 information from authentic sources at the national level or through designated
 intermediaries. In other cases (e.g., power of attorney), the represented natural
-person may be required to explicitly authorize the representative.
+person may be required to explicitly authorise the representative.
 
 Attestation for a natural person issued to a representative SHALL be managed through 
 a distinct attestation type. This attestation type SHALL specify the nature of the 
 representation and SHALL clearly define the operations that the representative is 
-authorized to perform, thereby restricting the scope of their authority. It SHALL NOT 
+authorised to perform, thereby restricting the scope of their authority. It SHALL NOT 
 be possible to conceal this information.
 
 Furthermore, this attestation type SHALL be either short-lived or revocable. In
@@ -321,7 +321,7 @@ need to be applied or would be helpful for signature-based mandates?
 The Commission SHALL create a Rulebook for attestations issued to a natural
 person representing another natural person. The Rulebook SHALL include attributes
 used for defining a validity period, the nature of the representation, and the operations 
-the representative is authorized to perform, thereby limiting the scope of its authorization.
+the representative is authorised to perform, thereby limiting the scope of its authorisation.
 
 **Requirement 2**
 An Attestation Provider issuing attestations to a natural
