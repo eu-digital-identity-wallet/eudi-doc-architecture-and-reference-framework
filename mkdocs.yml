@@ -192,6 +192,7 @@ nav:
       - discussion-topics/z-device-bound-attestations.md
   - Technical Specifications:
       - technical-specifications/README.md
+      - Published Errata: technical-specifications/errata.md
       - technical-specifications/ts1-eudi-wallet-trust-mark.md
       - technical-specifications/ts2-notification-publication-provider-information.md
       - technical-specifications/ts3-wallet-unit-attestation.md

@@ -170,4 +170,8 @@ All technical specifications are published openly on GitHub, following a transpa
 **Explore the technical specifications repository:**
 - [Technical Specifications to support EUDI Wallet implementation](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/blob/main/docs/technical-specifications/README.md)
 
+## Errata
+
+The European Commission publishes errata to the standards and technical specifications that the EUDI Wallet relies on. See the [list of published errata](errata.md).
+
 Last updated: Mon Jan 19 13:14:22 UTC 2026
