@@ -2013,10 +2013,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#53-feedback-from-lsp-and-ts12-implementers" class="md-nav__link">
+  <a href="#53-feedback-from-lsps-and-ts12-implementers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.3 Feedback from LSP and TS12 implementers
+        5.3 Feedback from LSPs and TS12 Implementers
       
     </span>
   </a>
@@ -3728,10 +3728,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#53-feedback-from-lsp-and-ts12-implementers" class="md-nav__link">
+  <a href="#53-feedback-from-lsps-and-ts12-implementers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.3 Feedback from LSP and TS12 implementers
+        5.3 Feedback from LSPs and TS12 Implementers
       
     </span>
   </a>
@@ -3879,7 +3879,7 @@
   
 
 
-<p>Version 0.8, updated 27 August 2026</p>
+<p>Version 0.95, updated 26 November 2026</p>
 <p><a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/discussions/660">Link to GitHub discussion</a></p>
 <h1 id="topic-aa-support-of-electronic-payments-customer-authentication-sca-with-the-wallet-refinement-round">Topic AA - Support of Electronic Payments Customer Authentication (SCA) with the Wallet (Refinement Round)<a class="headerlink" href="#topic-aa-support-of-electronic-payments-customer-authentication-sca-with-the-wallet-refinement-round" title="Link to this section">&para;</a></h1>
 <h2 id="1-introduction">1 Introduction<a class="headerlink" href="#1-introduction" title="Link to this section">&para;</a></h2>
@@ -3895,14 +3895,14 @@
 <p>The document is structured as follows:</p>
 <ul>
 <li>Chapter 2 provides the background of the current discussion related to support of electronic payments customer authentication (SCA) with the Wallet.</li>
-<li>Chapter 3 presents the legal requirements for functionality related to electronic payments authentication (SCA) with the Wallet - this part is the same as in Topic W Discussion Paper, amended with the latest PSR proposal ([PSR Provisional Agreement]) requirements.</li>
+<li>Chapter 3 presents the legal requirements for functionality related to electronic payments authentication (SCA) with the Wallet - this part is the same as in <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/discussion-topics/w-transactional-data-for-payments-and-other-use-cases.md">Topic W Discussion Paper</a>, amended with the latest PSR proposal ([PSR Provisional Agreement]) requirements.</li>
 <li>Chapter 4 summarises the current concept related to electronic payments authentication (SCA) with the Wallet and lists current HLRs. The ARF version referenced in this discussion paper is 3.0.0. </li>
 <li>Chapter 5 provides discussion items for the refinement round discussion</li>
 <li>Chapter 6 will, as a result of the refinement round discussion, provide a list of suggested changes and/or new High-Level Requirements proposals.</li>
 <li>Chapter 7 will, after completion of the refinement round, present additions and changes that will be made to the ARF main document as a result of the discussions. It will also provide an assessment of necessary changes related to the Technical Specifications.</li>
 </ul>
 <h3 id="14-acronyms">1.4 Acronyms<a class="headerlink" href="#14-acronyms" title="Link to this section">&para;</a></h3>
-<p>The table below presents key acronyms used in this document.</p>
+<p>The table below presents the key acronyms used in this document.</p>
 <table>
 <thead>
 <tr>
@@ -3912,24 +3912,28 @@
 </thead>
 <tbody>
 <tr>
+<td>SUA</td>
+<td>Strong User Authentication, as defined in <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a></td>
+</tr>
+<tr>
 <td>SCA</td>
-<td>Strong Customer Authentication</td>
+<td>Strong Customer Authentication, as defined in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a></td>
 </tr>
 <tr>
 <td>PSP</td>
-<td>Payment Service Provider</td>
+<td>Payment Service Provider, as defined in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a></td>
 </tr>
 <tr>
 <td>PISP</td>
-<td>Payment Initiation Service Provider</td>
+<td>Payment Initiation Service Provider, as defined in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a></td>
 </tr>
 <tr>
 <td>ASPSP</td>
-<td>Account Servicing Payment Service Provider</td>
+<td>Account Servicing Payment Service Provider, as defined in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a></td>
 </tr>
 <tr>
 <td>AISP</td>
-<td>Account Information Service Provider</td>
+<td>Account Information Service Provider, as defined in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a></td>
 </tr>
 <tr>
 <td>PSD</td>
@@ -3939,18 +3943,33 @@
 <td>PSR</td>
 <td>Payment Services Regulation</td>
 </tr>
+<tr>
+<td>RTS</td>
+<td>Regulatory Technical Standards</td>
+</tr>
+<tr>
+<td>MIT</td>
+<td>Merchant-Initiated Transaction, as defined in [PSR Provisional Agreement]</td>
+</tr>
+<tr>
+<td>EBA</td>
+<td>European Banking Authority</td>
+</tr>
 </tbody>
 </table>
 <h2 id="2-background">2 Background<a class="headerlink" href="#2-background" title="Link to this section">&para;</a></h2>
 <p>This topic (AA Refinement Round) is continuation of <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/discussion-topics/w-transactional-data-for-payments-and-other-use-cases.md">Topic W (Transactional data for payments and other use cases)</a> and <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/discussion-topics/aa-support-of-electronic-payments-SCA-with-wallet.md">Topic AA Support of Electronic Payments Customer Authentication (SCA) with the Wallet</a>.</p>
 <p>The legal requirements applicable to Topic AA were collected and discussed in Topic W related process.</p>
 <p>As an outcome of Topic W and Topic AA the set of new or modified HLRs was introduced to [Topic 20] of the ARF.</p>
-<p>The purpose of Topic AA Refinement Round is to discuss further, in detail, various aspects necessary to enable Wallet Providers to build harmonised and interoperable solutions for Strong Customer Authentication in the context of PSD2 and future PSR, based on the experience from the Large Scale Projects, especially from the current ones carried out by WeBuild and Aptitude consortiums.</p>
+<p>The purpose of Topic AA Refinement Round is to discuss in further detail, various aspects necessary to enable Wallet Providers to build harmonised and interoperable solutions for Strong Customer Authentication in the context of PSD2 and the future PSR, based on the experience from the Large Scale Pilots, especially from the current ones carried out by the WeBuild and Aptitude consortiums.</p>
 <h2 id="3-legal-requirements">3 Legal requirements<a class="headerlink" href="#3-legal-requirements" title="Link to this section">&para;</a></h2>
 <h3 id="31-european-digital-identity-regulation">3.1 European Digital Identity Regulation<a class="headerlink" href="#31-european-digital-identity-regulation" title="Link to this section">&para;</a></h3>
-<p>The <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a> requires the Wallets to support and provide a function of Strong User Authentication (SUA) that could be used to authenticate the User accessing or using an online service that requires identification and strong authentication (by EU or local law or by contractual obligation).
-The online services might be of any type, provided by public or private Service Providers in particular from the areas of transport, energy, banking, financial services, social security, health, drinking water, postal services, digital infrastructure, education or telecommunications (but not limited to these ones only). Examples of use cases include logging to an online service, giving a consent to an action which imposes a higher risk of fraud (eg. password change, change of a payment transaction limits) or authentication of a payment.</p>
-<p>Therefore the Wallet Solutions shall provide functionality that enables Relying Parties (which are various service providers) to use the Wallet Units as means of SUA, including payment authentication use case.</p>
+<p>The <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a> (Article 5f(2)) requires Wallets to support and provide a Strong User Authentication (SUA) function that can be used to authenticate the User accessing or using an online service that requires identification and strong authentication (by EU or national law or by contractual obligation).
+The online services might be of any type, provided by public or private Service Providers in particular in the areas of transport, energy, banking, financial services, social security, health, drinking water, postal services, digital infrastructure, education or telecommunications (but not limited to these). Examples of use cases include logging to an online service, giving a consent to an action which poses a higher risk of fraud (e.g. password change, change of a payment transaction limits) or authentication of a payment.</p>
+<p>Therefore Wallet Solutions shall provide functionality that enables Relying Parties (which are various service providers) to use Wallet Units as a means of SUA, including for the payment authentication use case.</p>
+<p><em>Note: See also <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/713526976/FAQ">Digital Identity Wallet Frequently Asked Questions</a>:</em> </p>
+<p><em>Is there a requirement for all wallets to offer SCA (strong customer authentication) to facilitate online payments by the end of 2027?</em></p>
+<p><em>Yes, indeed. The objective of the European Digital Identity Regulation is to offer all EU citizens a secure and trustworthy means of identification, authentication and to share digital documents. The Regulation also requires Member States to offer European Digital Identity Wallets to all EU citizens by end 2026 and obliges private service providers to accept the wallet for SCA (strong customer authentication) by end 2027. Consequently, all wallets must be able to offer this possibility.</em></p>
 <p>Below are the actual excerpts from the Regulation, including the recitals and the articles that establish these requirements.</p>
 <p><strong>Recital (62)</strong></p>
 <p><em>Secure electronic identification and the provision of attestation of attributes should offer additional flexibility and solutions for the financial services sector to allow the identification of customers and the exchange of specific attributes necessary to comply with, for example, customer due diligence requirements under a future Regulation establishing the Anti Money Laundering Authority, with suitability requirements stemming from investor protection law, or to support the fulfilment of strong customer authentication requirements for online identification for the purposes of account login and of initiation of transactions in the field of payment services.</em></p>
@@ -3959,14 +3978,14 @@ The online services might be of any type, provided by public or private Service 
 <p><strong>Article 5f(2)</strong></p>
 <p><em>Where private relying parties that provide services, with the exception of microenterprises and small enterprises as defined in Article 2 of the Annex to Commission Recommendation 2003/361/EC, are required by Union or national law to use strong user authentication for online identification or where strong user authentication for online identification is required by contractual obligation, including in the areas of transport, energy, banking, financial services, social security, health, drinking water, postal services, digital infrastructure, education or telecommunications, those private relying parties shall, no later than 36 months from the date of entry into force of the implementing acts referred to in Article 5a(23) and Article 5c(6) and only upon the voluntary request of the user, also accept European Digital Identity Wallets that are provided in accordance with this Regulation.</em></p>
 <h3 id="32-psd2">3.2 PSD2<a class="headerlink" href="#32-psd2" title="Link to this section">&para;</a></h3>
-<p>The <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> introduces and defines requirements for application of Strong Customer Authentication (SCA). This is an example of a law that mandates use of SUA, and therefore Relying Parties which are Payment Service Providers (usually banks), and some other entities in some cases (as defined by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>), fall under the obligation set out by Article 5f(2) of <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a>. </p>
-<p>Therefore the Wallet Solutions shall provide functionality that enables Relying Parties to use Wallets Units as a means of SCA.</p>
-<p>To complement <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>, a dedicated so called "regulatory technical standard" (commonly called as "RTS") has been delivered [RTS SCA]. It defines technical requirements for implementation and use of SCA.</p>
+<p>The <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> introduces and defines requirements for the application of Strong Customer Authentication (SCA). This is an example of a law that mandates the use of SUA, and therefore Relying Parties which are Payment Service Providers (usually banks), and some other entities in some cases (as defined by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>), fall under the obligation set out in Article 5f(2) of <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a>. </p>
+<p>Therefore Wallet Solutions shall provide functionality that enables Relying Parties to use Wallet Units as a means of SCA.</p>
+<p>To complement <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>, a dedicated so called "regulatory technical standard" (commonly referred to as "RTS") has been adopted [RTS SCA]. It defines technical requirements for the implementation and use of SCA.</p>
 <p>The main requirements related to SCA can be summarised as follows:
-- SCA requires use of (at least) two elements from three categories (knowledge, possession, inherence);  there is no requirement that they must be from different categories,
+- SCA requires the use of (at least) two elements from three categories (knowledge, possession, inherence);  there is no requirement that they must be from different categories,
 - means of SCA and the procedure shall be agreed between the payer and the PSP,
-- the use case where the SCA shall be applied are: accesses to a payment account online, initiation of an electronic payment transaction, carrying out any action through a remote channel which may imply a risk of payment fraud or other abuses,
-- SCA shall apply "dynamic linking" - a procedure that links the transaction to a specific transaction data (amount, payee), with use of an authentication code specific to this transaction, and use of cryptography,
+- the use case where the SCA shall be applied are: access to a payment account online, initiation of an electronic payment transaction, carrying out any action through a remote channel which may imply a risk of payment fraud or other abuses,
+- for electronic remote payment transactions, SCA shall apply "dynamic linking" - a procedure that links the transaction to a specific transaction data (amount, payee), with the use of an authentication code specific to this transaction, and the use of cryptography,
 - there are only generic requirements related to display message to the User - to make the User aware of the transaction being consented (amount and payee).
 - SCA can be realised prior or after the execution of the payment transaction,
 - SCA can be realised via PSP, payee or PISP.</p>
@@ -3976,14 +3995,15 @@ The online services might be of any type, provided by public or private Service 
 <p><strong>PSD2 Article 64(1)</strong><br />
 (Consent and withdrawal of consent) </p>
 <p><em>Member States shall ensure that a payment transaction is considered to be authorised only if the payer has given consent to execute the payment transaction. A payment transaction may be authorised by the payer prior to or, if agreed between the payer and the payment service provider, after the execution of the payment transaction.</em> </p>
-<p><strong>PSD2 article 64(2)</strong><br />
+<p><strong>PSD2 Article 64(2)</strong><br />
 (Consent and withdrawal of consent) </p>
 <p><em>Consent to execute a payment transaction or a series of payment transactions shall be given in the form agreed between the payer and the payment service provider. Consent to execute a payment transaction may also be given via the payee or the payment initiation service provider.</em> </p>
-<p><strong>PSD2 article 64(4)</strong> </p>
+<p><strong>PSD2 Article 64(4)</strong> 
+(Consent and withdrawal of consent) </p>
 <p><em>The procedure for giving consent shall be agreed between the payer and the relevant payment service provider(s).</em> </p>
 <p><strong>PSD2 Article 72(1)</strong><br />
 (Evidence on authentication and execution of payment transactions) </p>
-<p><em>Member States shall require that, where a payment service user denies having authorised an  executed payment transaction or claims that the payment transaction was not correctly executed, it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the accounts and not affected by a technical breakdown or some other deficiency of the service provided by the payment service provider</em> </p>
+<p><em>Member States shall require that, where a payment service user denies having authorised an  executed payment transaction or claims that the payment transaction was not correctly executed, it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the accounts and not affected by a technical breakdown or some other deficiency of the service provided by the payment service provider.</em> </p>
 <p><strong>PSD2 Article 72(2)</strong><br />
 (Evidence on authentication and execution of payment transactions) </p>
 <p><em>If the payment  transaction  is  initiated through a  payment  initiation  service provider, the  burden  shall  be  on  the  payment  initiation service provider to prove that within its sphere of competence, the payment transaction was authenticated,  accurately recorded and  not  affected  by  a  technical breakdown or  other  deficiency  linked  to  the  payment  service  of which it is in charge.</em></p>
@@ -3999,10 +4019,10 @@ The online services might be of any type, provided by public or private Service 
 <p><strong>RTS Recital (4)</strong>
 (Dynamic linking) </p>
 <p><em>Dynamic linking is possible through the generation of authentication codes which is subject to a set of strict security requirements. To remain technologically neutral a specific technology for the implementation of authenti­cation codes should not be required. Therefore authentication codes should be based on solutions such as generating and validating one-time passwords, digital signatures or other cryptographically underpinned validity assertions using keys or cryptographic material stored in the authentication elements, as long as the security requirements are fulfilled.</em></p>
-<p><strong>RTS Article 1(1)</strong> </p>
+<p><strong>RTS Article 2(1)</strong> </p>
 <p><em>Payment service providers shall have transaction monitoring mechanisms in place that enable them to detect unauthorised or fraudulent payment transactions for the purpose of the implementation of the security measures referred to in points (a) and (b) of Article 1.</em>
 <em>Those mechanisms shall be based on the analysis of payment transactions taking into account elements which are typical of the payment service user in the circumstances of a normal use of the personalised security credentials.</em></p>
-<p><strong>RTS Article 1(2)</strong></p>
+<p><strong>RTS Article 2(2)</strong></p>
 <p><em>Payment service providers shall ensure that the transaction monitoring mechanisms take into account, at a minimum, each of the following risk-based factors:</em></p>
 <p><em>(a) lists of compromised or stolen authentication elements;</em></p>
 <p><em>(b) the amount of each payment transaction;</em></p>
@@ -4029,27 +4049,27 @@ The online services might be of any type, provided by public or private Service 
 (b) the authentication code generated is specific to the amount of the payment transaction and the payee agreed to by the payer when initiating the transaction; 
 (c) the authentication code accepted by the payment service provider corresponds to the original specific amount of the payment transaction and to the identity of the payee agreed to by the payer;</em></p>
 <h3 id="33-psr">3.3 PSR<a class="headerlink" href="#33-psr" title="Link to this section">&para;</a></h3>
-<p>The Payment Services Regulation (PSR) aims to replace <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> in the scope related to SCA. The first PSR text proposal ([PSR Proposal]) was published in 2023 and is a subject of further works within the legislative process of the European Union. As a result, a new proposal was presented in May 2026 ([PSR Provisional Agreement]). 
-In general, PSR keeps the same concept of SCA as <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> and [RTS SCA], but introduces some minor changes to application of SCA. The main aspects and changes to SCA can be summarised as follows:</p>
+<p>The Payment Services Regulation (PSR) aims to replace <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> in the scope related to SCA. The first PSR text proposal ([PSR Proposal]) was published in 2023 and has since been a subject to further work within the legislative process of the European Union. As a result, a new proposal was presented in May 2026 ([PSR Provisional Agreement]). 
+In general, PSR keeps the same concept of SCA as <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> and [RTS SCA], but introduces some minor changes to the application of SCA. The main aspects and changes to SCA can be summarised as follows:</p>
 <ul>
-<li>definition of SCA provides an exception that the authentication elements can be from the same category if the category is "inherence"; EBA is pointed to develop guidelines on this,</li>
-<li>adding new cases requiring explicitly application of SCA (tokenised payment instrument creation, change of a spending limit, password or contact information, mobile application activation, proximity payments that require connection with internet),</li>
-<li>introduction of a term "mobile application", which refers to a means of payment initiation or giving a consent by a User, </li>
-<li>provision of requirements related to activation of the mobile application (delay in activation, use of a different channel, SCA),</li>
-<li>requirement to display payee's commercial trade name and legal name in transaction information displayed to the user (apart from amount),</li>
-<li>adding accessibility requirements,</li>
-<li>stating that carrying out a SCA process is not alone a sufficient evidence for authorisation of a transaction,</li>
-<li>adding liability for the payment transaction of technical service providers (which may refer to SCA providers/operators), proportionately to their failure,</li>
-<li>requiring to have an outsourcing agreement with technical service providers providing SCA,</li>
-<li>forbidding ASPSPs (banks) putting obstacles to PISPs and AISPs in reference to application of SCA (such obstacles could be e.g. requiring more SCA steps, limiting SCA methods), </li>
-<li>introduction of a concept of Merchant Initiated Transactions (MIT), where the payment initiation and SCA can be applied together at the check-out at the merchant side,</li>
-<li>adding possible liability shifts to: PSPs of payees (if they fail to "develop or amend" systems necessary for SCA), "another PSPs" or "intermediaries" (if they participate in the process),</li>
-<li>extending/detailing transaction monitoring requirements - allowing i.a. collection of "environmental and behavioural characteristics", session data (e.g. device internet protocol address-range), User's device data (eg. an identifier),</li>
-<li>requirement of transaction monitoring put on both sides: payer's and payee's PSPs,</li>
+<li>Acknowledgment EUDI Wallet as a means of SCA and obligation for PSPs to accept them,</li>
+<li>RTS on SCA are to be reviewed and updated taking into account European Digital Identity Wallets among other developments,</li>
+<li>More detailed rules on SCA application:</li>
+<li>When: tokenization of payment instrument, increase of spending limit, opting-out of delay period, mobile application activation, remote payments incl. proximity payments requiring internet connection, set-up of mandate for payments initiated by the payee;</li>
+<li>How: the two elements of SCA must be from different categories; solutions based on two ‘inherence’ elements may be used if independence fully preserved (assessment by NCAs);</li>
+<li>Introduction of the term "mobile application", which refers to a means of payment initiation or of giving consent by a User, </li>
+<li>Provision of requirements related to the activation of the mobile application (delay in activation, use of a different channel, SCA),</li>
+<li>Requirement to display the payee's commercial trade name and legal name in the transaction information displayed to the User (in addition to the amount),</li>
+<li>Adding liability of technical service providers (which may include SCA providers/operators) for the payment transaction, proportionate to their failure,</li>
+<li>Requirement of outsourcing agreements with technical service providers providing SCA,</li>
+<li>Introduction of a concept of the Merchant-Initiated Transactions (MITs), where the payment initiation and SCA can be applied together at check-out on the merchant side,</li>
+<li>Option of liability shift to: PSPs of payees (if they fail to "develop or amend" systems necessary for SCA), "another PSP" or an "intermediary" (if they participate in the process),</li>
+<li>Extending/detailing transaction monitoring requirements - allowing i.a. the collection of "environmental and behavioural characteristics", session data (e.g. device internet protocol address-range), and User's device data (e.g. an identifier),</li>
+<li>extending/detailing transaction monitoring requirements - allowing i.a., collection of "environmental and behavioral characteristics", session data (e.g., device internet protocol address-range), User's device data (e.g., an identifier),</li>
 <li>option for AISPs to apply own SCA (entails shift of liability).</li>
 </ul>
 <p>Below are the actual excerpts from the [PSR Provisional Agreement], including the recitals and the articles that establish these requirements.</p>
-<p><em>Note: To following excerpts come from the latest proposal ([PSR Provisional Agreement]), that is a subject of further legislative works and therefore may change.</em></p>
+<p><em>Note: The following excerpts come from the latest proposal ([PSR Provisional Agreement]), which is subject to further legislative work and therefore may change.</em></p>
 <p><strong>Recital (22)</strong> </p>
 <p><em>Despite the fact that Near-Field Communication (NFC) enables the initiation of a payment transaction, considering it as a fully-fledged "payment instrument" would pose some challenges, for example for the application of strong customer authentication for contactless payments at the point of sale and of the payment service provider’s liability regime. NFC should therefore rather be considered as a functionality of a payment instrument and not as a payment instrument as such.</em></p>
 <p><strong>Recital (73c)</strong></p>
@@ -4076,7 +4096,7 @@ different categories. To allow for innovations in authentication technology, an 
 <p><strong>Recital (109a)</strong> </p>
 <p><em>In the interest of establishing a level-playing field among different payment instruments, it should be possible to initiate one or several recurring credit transfers, including of varying amounts, without the obligation to apply strong customer authentication where such credit transfers are initiated by the payment service provider of the payer following a request from the payee, provided that certain cumulative conditions are met. In particular, this should be possible where the request from the payee is based on the payee’s agreement with the payer which sets out the conditions regarding frequency of payments and amounts to be paid, where the payer sets up an agreement with its payment service provider which is subject to strong customer authentication and which instructs the provider to execute the respective credit transfers in line with the agreement of the payer with the payee, and where the initiation of the respective credit transfers by the payer’s payment service provider does not require any additional action from the payer. To ensure equivalent safeguards, the provisions concerning refunds and requests for refunds applicable to payment transactions initiated by or through a payee should apply to credit transfers falling under this framework under the same conditions as those applicable to merchant-initiated transactions. In addition, to promote unhindered innovation and accelerate broader availability of efficient payments methods to payers and payees at the point of interaction, it is necessary to allow the possibility to initiate one or several recurring credit transfers under that framework as of the date of entry into force of this Regulation.</em></p>
 <p><strong>Recital (111)</strong> </p>
-<p><em>European Digital Identity Wallets implemented under Regulation (EU) No 910/201418 of the European Parliament and of the Council, as amended by Regulation [XXX], are electronic identification means that offer identification and authentication tools for accessing financial services across borders, including payment services. The introduction of the European Digital Identity Wallet would further facilitate cross-border digital identification and authentication for secure digital payments and facilitate the development of a pan-European digital payments landscape. Pursuant to Art. 5f(2) of Regulation (EU) No 910/2014, payment service providers will be under an obligation to accept the use of the EU Digital Identity Wallets for supporting the fulfilment of SCA requirements for online identification for the purposes of account login and of initiation of transactions in the field of payment services. The EBA should be tasked with the drafting of regulatory technical standards which should specifically take into account the use of EU Digital Identity Wallets to support the fulfilment of SCA requirements for the purposes above.</em></p>
+<p><em>European Digital Identity Wallets implemented under Regulation (EU) No 910/2014 of the European Parliament and of the Council, as amended by Regulation [XXX], are electronic identification means that offer identification and authentication tools for accessing financial services across borders, including payment services. The introduction of the European Digital Identity Wallet would further facilitate cross-border digital identification and authentication for secure digital payments and facilitate the development of a pan-European digital payments landscape. Pursuant to Art. 5f(2) of Regulation (EU) No 910/2014, payment service providers will be under an obligation to accept the use of the EU Digital Identity Wallets for supporting the fulfilment of SCA requirements for online identification for the purposes of account login and of initiation of transactions in the field of payment services. The EBA should be tasked with the drafting of regulatory technical standards which should specifically take into account the use of EU Digital Identity Wallets to support the fulfilment of SCA requirements for the purposes above.</em></p>
 <p><strong>Recital (114)</strong> </p>
 <p><em>Given that dynamic linking addresses the risks of tampering with the payee name and the specific amount of the transaction between the moment a payment order is placed and authentication of payments, but also the risk of fraud more generally, for mobile payments for which the performance of strong customer authentication requires the use of internet on the payer’s device, payment service providers should also apply elements which dynamically link the transaction to a specific amount and a specific payee or harmonised security measures of identical effect, which ensure the confidentiality, authenticity and integrity of the transaction throughout all of the phases of initiation.</em></p>
 <p><strong>Recital (120)</strong> </p>
@@ -4092,7 +4112,7 @@ application of SCA within the remit of their role in the initiation or execution
 servicing payment service provider adds additional steps or required actions in the user journey compared to the equivalent authentication procedure offered to payment service users when directly accessing their payment accounts or initiating a payment with the account servicing payment service provider;
 (k) imposing that the user be automatically redirected, at the stage of authentication, to the account servicing payment service provider’s web page address, when the dedicated interface does not support all the authentication procedures made available by the account servicing payment service provider to its payment service users;
 (l) requiring two strong customer authentications in a payment initiation service-only journey where the payment initiation service provider transmits to the account servicing payment service provider all the information necessary to initiate the payment, namely one strong customer authentication for the yes/no confirmation and a second strong customer authentication for payment initiation.</em></p>
-<p><strong>Article 4a</strong></p>
+<p><strong>Article 51(4a)</strong></p>
 <p><em>Where the payment service provider offers the payment service user the possibility to initiate or give consent to payment transactions by means of a mobile application, the payment
 service provider shall require strong customer authentication and the use of different communication channels to activate the mobile application.</em></p>
 <p><strong>Article 55(2)</strong>
@@ -4226,31 +4246,31 @@ service providers providing issuing and acquiring services through a single lega
 (Regulatory technical standards on authentication, communication and transaction monitoring mechanisms)</p>
 <p><em>In accordance with Article 10 of Regulation (EU) No 1093/2010, the EBA shall review and, if appropriate, update the regulatory technical standards on a regular basis in order, inter alia, to take account of innovation and technological developments, and the provisions of Chapter II of Regulation (EU) 2022/2554, and the European Digital Identity Wallets implemented under Regulation (EU) No 910/2014.</em></p>
 <h2 id="4-current-concept-of-wallet-based-sca">4 Current Concept of Wallet-Based SCA<a class="headerlink" href="#4-current-concept-of-wallet-based-sca" title="Link to this section">&para;</a></h2>
-<p>This chapter contains recap of the current ARF concept and requirements for the wallet-based SCA.</p>
+<p>This chapter contains a recap of the current ARF concept and requirements for wallet-based SCA.</p>
 <h3 id="41-sca-attestations-and-presentation">4.1 SCA Attestations and Presentation<a class="headerlink" href="#41-sca-attestations-and-presentation" title="Link to this section">&para;</a></h3>
-<p>The general concept of SCA with use of the Wallet is based on a dedicated attestation ("SCA Attestation") that represents a means of SCA for a given payment instrument (card payment, account to account payment, etc.).</p>
-<p>Presentation of an attribute from an SCA Attestation is associated with inclusion of payment-related transactional data as a part of the payload of the presentation request (<code>transaction_data</code> parameter as defined in [OID4VP]).</p>
-<p>Such a presentation is therefore not a "normal" presentation of an attribute - by presenting an attribute, the user gives consent to execution of a payment. </p>
-<p>At the same time, a presentation of attributes from an SCA Attestation may be combined with presentation of other attributes from non-SCA Attestations (eg. age).</p>
+<p>The general concept of SCA with the use of the Wallet is based on a dedicated attestation ("SCA Attestation") that represents a means of SCA for a given payment instrument (card payment, account to account payment, etc.).</p>
+<p>Presentation of an attribute from an SCA Attestation is associated with the inclusion of payment-related transactional data as a part of the payload of the presentation request (the <code>transaction_data</code> parameter as defined in [OID4VP]).</p>
+<p>Such a presentation is therefore not a "normal" presentation of an attribute - by presenting an attribute, the User gives consent to the execution of a payment. </p>
+<p>At the same time, a presentation of attributes from an SCA Attestation may be combined with presentation of other attributes from non-SCA Attestations (e.g. age).</p>
 <h3 id="42-use-cases">4.2 Use Cases<a class="headerlink" href="#42-use-cases" title="Link to this section">&para;</a></h3>
-<p>The current concept of SCA in ARF and related [TS12] specification takes into account the use cases defined by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> and [RTS SCA], where application of SCA is required when a User:
+<p>The current concept of SCA in ARF and the related [TS12] specification takes into account the use cases defined by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> and [RTS SCA], where the application of SCA is required when a User:
 + initiates an electronic payment transaction, 
 + accesses their payment account online,
 + carries out any action through a remote channel which may imply a risk of payment fraud or other abuses.</p>
-<p>In the case of initiating an electronic payment transaction or a series thereof, payers can further give their consent either directly to their ASPSP (e.g. a bank), or via a payee (eg. a merchant) or a PISP (eg. an acquirer).</p>
-<p>The ARF [Topic 20] introduces the concept of SCA that is based on dedicated SUA attestations issued into the User’s Wallet Unit by their ASPSP and later presented by the Wallet Unit to a Relying Party, constituting SCA (more details in the later part of this chapter). 
-In this context, there will be two base flow models, depending on what entity the User interacts with in the SCA process (SUA attestation presentation): </p>
+<p>In the case of initiating an electronic payment transaction or a series thereof, payers can further give their consent either directly to their ASPSP (e.g. a bank), or via a payee (e.g. a merchant) or a PISP (e.g. an acquirer).</p>
+<p>The ARF [Topic 20] introduces a concept of SCA based on dedicated SUA attestations issued to the User’s Wallet Unit by their ASPSP and later presented by the Wallet Unit to a Relying Party, constituting SCA (more details in the later part of this chapter). 
+In this context, there are two basic flow models, depending on which entity the User interacts with in the SCA process (SUA attestation presentation): </p>
 <ul>
 <li>
-<p><strong>2-Party Model</strong> (aka <strong>Issuer-Requested Flow</strong>), where the ASPSP acts as both the Attestation Issuer and Relying Party; in this scenario <strong>all three SCA use cases are permitted</strong>;</p>
+<p><strong>2-Party Model</strong> (aka <strong>Issuer-Requested Flow</strong>), where the ASPSP acts as both the Attestation Provider and the Relying Party; in this scenario <strong>all three SCA use cases are permitted</strong>;</p>
 </li>
 <li>
-<p><strong>3-Party Model</strong> (aka <strong>Payee-Requested Flow</strong>), where the Attestation Issuer differs from the Relying Party; in this scenario <strong>only the payment initiation SCA use case is permitted</strong>.</p>
+<p><strong>3-Party Model</strong> (aka <strong>Payee-Requested Flow</strong>), where the Attestation Provider differs from the Relying Party; in this scenario <strong>only the payment initiation SCA use case is permitted</strong>.</p>
 </li>
 </ul>
 <h3 id="43-technical-specification-for-sca-with-the-wallet">4.3 Technical Specification for SCA with the Wallet<a class="headerlink" href="#43-technical-specification-for-sca-with-the-wallet" title="Link to this section">&para;</a></h3>
-<p>In 2025, the European Commission provided [TS12] specification that has been developed with strong contribution from representatives of Large Scale Pilot consortiums - WeBuild and Aptitude.  </p>
-<p>In general [TS12] aims to define behaviour of the Wallet Units when receiving a presentation request of attributes from an SCA Attestation (that contains payment transaction data as a payload, and where a presentation of the attributes effectively constitutes an act of SCA). Therefore, the Wallet Providers shall implement their Wallet Solutions in compliance with [TS12].</p>
+<p>In 2025, the European Commission published the [TS12] specification, which was developed with a strong contribution from representatives of the Large Scale Pilot consortiums - WeBuild and Aptitude.  </p>
+<p>In general [TS12] aims to define the behaviour of Wallet Units when receiving a presentation request for attributes from an SCA Attestation (which contains payment transaction data as a payload, and where a presentation of the attributes effectively constitutes an act of SCA). Therefore, Wallet Providers shall implement their Wallet Solutions in compliance with [TS12].</p>
 <p>[TS12] contains:
 + overview of the SCA scenarios at stake,
 + minimum requirements and specifications for transactional data sent in a presentation request,
@@ -4258,35 +4278,35 @@ In this context, there will be two base flow models, depending on what entity th
 + transactional data processing and display message rendering requirements,
 + other necessary requirements related to Wallet Solutions" functionality, interoperability or security.</p>
 <h3 id="44-rulebook-for-sca-attestation">4.4 Rulebook for SCA Attestation<a class="headerlink" href="#44-rulebook-for-sca-attestation" title="Link to this section">&para;</a></h3>
-<p>To complement [TS12] an SCA Attestation Rulebook, at least one, shall be made available. Such a rulebook is yet to be delivered.
-As [TS12] provides some mandatory requirements for SCA Attestation content and issuance, the SCA Attestation Rulebooks shall conform with [TS12] specification. </p>
+<p>To complement [TS12], at least one an SCA Attestation Rulebook, shall be made available. Such a rulebook is yet to be delivered. As [TS12] provides some mandatory requirements for SCA Attestation content and issuance, the SCA Attestation Rulebooks shall conform to the [TS12] specification. </p>
 <p>At the same time, the SCA Attestation Rulebooks may provide additional requirements and specifications extending [TS12] (for instance to improve user experience or customise the scenarios) that may be implemented by Wallet Solutions on a voluntary basis.</p>
 <h3 id="45-transactional-data-types">4.5 Transactional Data Types<a class="headerlink" href="#45-transactional-data-types" title="Link to this section">&para;</a></h3>
-<p>To enable the use cases (presented in Section 4.2) and ensure interoperability between Wallet Providers, [TS12] standardises data schemas of <code>transaction_data</code> parameter content. </p>
-<p>It defines effectively four types of <code>transaction_data</code> payload, for:
+<p>To enable the use cases (presented in Section 4.2) and ensure interoperability between Wallet Providers, [TS12] standardises the data schemas of the <code>transaction_data</code> parameter content. </p>
+<p>It effectively defines four types of <code>transaction_data</code> payload, for the following scenarios:
 + payment confirmation,
 + login and confirmation of actions carrying a risk of fraud or abuse,
 + accessing payment account information, and
 + e-mandates for Payee-initiated transactions.</p>
-<p>The transactional data is used to render a display message to the user and to provide ensure "dynamic linking" mechanism, as required by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>.</p>
-<p>The transactional data schemas are fixed, and modifying them or adding new types (eg. to address new cases) requires updating of [TS12] and Wallet Units in the field.</p>
+<p>The transactional data is used to render a display message to the User and to provide the "dynamic linking" mechanism, as required by <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>.</p>
+<p>The transactional data schemas are fixed, and modifying them or adding new types (e.g. to address new cases) requires updating of [TS12], as well as the Wallet Units in the field.</p>
 <h3 id="46-transactional-validation">4.6 Transactional Validation<a class="headerlink" href="#46-transactional-validation" title="Link to this section">&para;</a></h3>
-<p>To avoid unexpected wallet behaviour and to prevent misuse and frauds, the type of transactional data used in an SCA presentation request shall match to a specific SCA Attestation. </p>
-<p>Therefore the Wallet Unit, after reception of a presentation request with <code>transaction_data</code> parameter present, shall: </p>
+<p>To avoid unexpected wallet behaviour and to prevent misuse and fraud, the type of transactional data used in an SCA presentation request shall match a specific SCA Attestation. </p>
+<p>Therefore the Wallet Unit, after receiving of a presentation request with the <code>transaction_data</code> parameter present, shall: </p>
 <ul>
 <li>Verify that the requested attestation type is an SCA Attestation</li>
 <li>Verify that the <code>transaction_data</code> payload type matches the type of the SCA Attestation</li>
 <li>Validate that the <code>transaction_data</code> payload conforms to the transactional data type schema</li>
 </ul>
-<p>If any of these verifications fail the Wallet Unit shall cease processing.</p>
+<p>If any of these verifications fails the Wallet Unit shall cease processing.</p>
 <h3 id="47-user-message-rendering">4.7 User Message Rendering<a class="headerlink" href="#47-user-message-rendering" title="Link to this section">&para;</a></h3>
-<p>To meet requirements of <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> the Wallet Unit shall ensure the User is able to give ab explicit and informed consent to the transaction, that is a payment transaction. Therefore, the Wallet Unit shall display transactional data and some related information, in conjunction with the requested attributes of an SCA Attestation, to the User. The information shall be displayed in a clear, understandable and accurate manner, for review before obtaining the User's confirmation for the transaction.</p>
-<p>[TS12] defines mandatory and optional user interface visual elements that may appear on the screen of the User's device. The rendering mechanism is partially customisable and dynamic: the number of available UI elements and their parameters are fixed, but an SCA Attestation Provider (which normally is a bank/PSP) may define own content (e.g., labels of the confirmation and denial actions buttons, transaction title or security hint, including localisation and support of language multiple languages). </p>
+<p>To meet the requirements of <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a> the Wallet Unit shall ensure that the User is able to give explicit and informed consent to the transaction, that is a payment transaction. Therefore, the Wallet Unit shall display transactional data and some related information, in conjunction with the requested attributes of an SCA Attestation, to the User. The information shall be displayed in a clear, understandable and accurate manner, for review before obtaining the User's confirmation of the transaction.</p>
+<p>[TS12] defines mandatory and optional user interface visual elements that may appear on the screen of the User's device. The rendering mechanism is partially customisable and dynamic: the number of available UI elements and their parameters are fixed, but an SCA Attestation Provider (which is normally a bank/PSP) may define its own content (e.g., labels of the confirmation and denial actions buttons, transaction title or security hint, including localisation and support for multiple languages). </p>
 <h3 id="48-response-and-proof-package">4.8 Response and Proof Package<a class="headerlink" href="#48-response-and-proof-package" title="Link to this section">&para;</a></h3>
-<p>The presentation response provides not only the attributes being presented, but also the "authentication code" (<code>jti</code> parameter), being a part of dynamic linking mechanism, the response mode (whether direct or via DC-API) and authentication method information.
-Such a response constitutes a proof for the User's consent to an SCA transaction.</p>
+<p>The presentation response provides not only the attributes being presented, but also the "authentication code" (the <code>jti</code> parameter), which is a part of the dynamic linking mechanism, the response mode (whether direct or via DC-API) and authentication method information.
+Such a response constitutes a proof of the User's consent to an SCA transaction.</p>
 <h3 id="49-sca-related-hlrs">4.9 SCA-related HLRs<a class="headerlink" href="#49-sca-related-hlrs" title="Link to this section">&para;</a></h3>
-<p>The relevant High Level Requirements are defined in ARF's [Topic 20] - Strong User authentication for electronic payments.</p>
+<h4 id="491-list-of-applicable-hlrs">4.9.1 List of Applicable HLRs<a class="headerlink" href="#491-list-of-applicable-hlrs" title="Link to this section">&para;</a></h4>
+<p>The relevant High Level Requirements are defined in ARF's [Topic 20] - Strong User authentication for electronic payments:</p>
 <table>
 <thead>
 <tr>
@@ -4329,67 +4349,190 @@ Such a response constitutes a proof for the User's consent to an SCA transaction
 </tr>
 </tbody>
 </table>
+<p>In addition, the following HLRs, from other topics, are also applicable:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Index</strong></th>
+<th><strong>Requirement specification</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ISSU_33b​</td>
+<td>A Wallet Provider SHALL ensure that its Wallet Units support all attestations conforming to attestation schemes registered in the catalogue of schemes for the attestation of attributes established by the Commission pursuant to Article 8 of Commission Implementing Regulation (EU) 2025/1569, where such attestations use a format and issuance protocol supported by Wallet Units pursuant to Commission Implementing Regulations (EU) 2024/2977, 2024/2979 and 2024/2982.​</td>
+</tr>
+<tr>
+<td>ARB_22</td>
+<td>The Scheme Provider for an Attestation Rulebook SHALL specify all technical details necessary to ensure interoperability, security, and privacy of that attestation.</td>
+</tr>
+</tbody>
+</table>
+<p>Note: An Attestation Rulebook may also specify requirements regarding how the Wallet Unit must display the attestation and the attributes in it to the User.</p>
+<h4 id="492-summary-of-hlrs">4.9.2 Summary of HLRs<a class="headerlink" href="#492-summary-of-hlrs" title="Link to this section">&para;</a></h4>
+<p>The current HLRs can be summarised as below:
+- Each Wallet Solution shall comply with [TS12], which ensures the processing of requests associated with SCA attestations (a specific type of SUA attestation);
+- At least one SCA Attestation Rulebook needs to be made available and this rulebook shall be aligned with [TS12]; such a rulebook needs to be delivered by the "market";
+- There may be other technical specifications and rulebooks for SUA attestations, but their support by Wallet Solutions/Units may not be guaranteed; before issuing such a SUA attestation, the Attestation Provider shall make sure a given Wallet Unit supports it;
+- If a Scheme Provider provides a rulebook for a SUA Attestation, it shall indicate the related technical specification (necessary for Wallet Solutions to properly process the presentation request with the associated transactional data type). 
+- If a SUA attestation rulebook is registered in the catalogue of schemes published by the Commission, Wallet Providers shall ensure their Wallet Solutions support it (this may entail compliance with  additional technical specifications, other than [TS12]);
+- Once a Wallet Unit receives a presentation request for a SUA Attestation (containing the transactional data parameter), the Wallet Unit shall perform vetting: recognise the transactional data type, validate the compliance of the transactional data parameter with the applicable Rulebooks and/or technical specification, and check if the given transactional data type is intended for the SUA Attestation at stake; if the vetting result is negative (or the vetting process fails for any reason) - it shall stop processing such a request.     </p>
 <h2 id="5-discussion-items">5 Discussion Items<a class="headerlink" href="#5-discussion-items" title="Link to this section">&para;</a></h2>
 <h3 id="51-rulebooks">5.1 Rulebooks<a class="headerlink" href="#51-rulebooks" title="Link to this section">&para;</a></h3>
-<p>As of now there is no SCA Attestation rulebook available. In general, such a rulebook (on or more) should be normally provided by the market. </p>
+<p>As of now there is no SCA Attestation Rulebook available. In general, such a rulebook (one or more) should normally be provided by the market. </p>
 <p>As part of the discussion, the following questions are to be answered:</p>
 <p><strong>QUESTION 1</strong>: Are there any Member States or other stakeholders working on the SCA rulebook? </p>
-<p><strong>QUESTION 2</strong>: Who should provide the SCA rulebook(s)? Is it expected that the Commission takes initiative and provide such a rulebook? </p>
+<p><strong>QUESTION 2</strong>: Who should provide the SCA rulebook(s)? Is it expected that the Commission takes initiative and provides such a rulebook? </p>
+<p><em>(Update after the Cooperation Group Meetings:)</em></p>
+<p>In September 2026, the European Payments Council announced the launch of the SCARLET task force (see <a href="https://www.europeanpaymentscouncil.eu/news-insights/news/epc-launches-scarlet-initiative-support-consistent-use-eu-digital-identity">EPC's press release</a>) which is "a new standardisation framework designed to support the consistent acceptance of EU Digital Identity Wallets by payment service providers (PSPs) in the context of SCA". The EPC Taskforce SCARLET is expected to deliver a Rulebook (version 1.0) by the end of 2027. The documents developed by the EPC are expected to become the key reference for the whole industry in Europe for the standardisation of SCA in the context of the EUDI Wallet.</p>
 <h3 id="52-limitations-of-ts12-and-market-needs">5.2 Limitations of TS12 and Market Needs<a class="headerlink" href="#52-limitations-of-ts12-and-market-needs" title="Link to this section">&para;</a></h3>
-<p>The [TS12] model has some characteristics by design that can be considered as limitations:
-- fixed transactional data types, which means hardcoding therefore Wallet Solutions capable to support only fixed use cases,
-- it requires update of [TS12] and Wallet Unit software to support any new use case or change of transactional data type specification, <br />
-- semi-static rendering rules - the number of available UI elements and their parameters are fixed, while banks and payment sector stakeholders eager to have more flexibility, to optimise user experience or meet business requirements eg. related to branding,
-- as a general rule, Wallet Units are not allowed to provide any additional information about the User or its device as "fraud signals". This may not be sufficient to implement best practices related to payment transaction risk monitoring (requirement of <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>), equivalent to today's SCA solutions used by banks, 
-- related to the point above, the response to presentation provides a limited "proof package" (see Section 4.6) that could be extended to improve bank's process for transaction risk monitoring.</p>
-<p>Simultaneously the market takes initiatives to reuse the [TS12] wallet-based SCA concept for payment initiation processes, in particular in the 3-Party Model (Payee-Requested Flow) in so called Merchant Initiated Transactions (as defined in [PSR Provisional Agreement]). </p>
-<p>Yet another aspect for consideration is the similarity with a remote signature authorisation process as another use case for SUA Attestation and transactional data. As of now, there is another standard being independently developed by ETSI (TS 119 432) that addresses similar need of a user consent. As of now, the two specifications (TS12 and ETSI TS 119 432) have to be implemented by Wallet Providers independently while some parts are common, and could potentially rely on a common specification (e.g., for core functionality such as display screen rendering).  </p>
-<p>There might exist more limitations or business needs for improving the TS12; identification of them is one goal of the Topic AA RR discussion process.</p>
+<p>The [TS12] model has some characteristics by design that can be considered limitations:
+- fixed transactional data types, which means hardcoding and therefore Wallet Solutions capable supporting of only fixed use cases,
+- the need to update [TS12] and Wallet Unit software to support any new use case or any change to a transactional data type specification, <br />
+- semi-static rendering rules - the number of available UI elements and their parameters are fixed, while banks and payment sector stakeholders are eager to have more flexibility, to optimise user experience or meet business requirements e.g. related to branding,
+- as a general rule, Wallet Units are not allowed to provide any additional information about the User or its device as "fraud signals". This may not implementallow for the implementation of best practices related to payment transaction risk monitoring (a requirement of <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>), equivalent to today's SCA solutions used by banks, 
+- related to the point above, the response to a presentation request provides a limited "proof package" (see Section 4.8) that could be extended to improve banks' transaction risk monitoring processes.</p>
+<p>Simultaneously the market is taking initiatives to reuse the [TS12] wallet-based SCA concept for payment initiation processes, in particular in the 3-Party Model (Payee-Requested Flow) for so-called Merchant-Initiated Transactions (as defined in [PSR Provisional Agreement]). </p>
+<p>Yet another aspect for consideration is the similarity with the remote signature authorisation process as another use case for SUA atestations and transactional data. Currently, another standard is being independently developed by ETSI (TS 119 432) that addresses a similar need for user consent. As of now, the two specifications (TS12 and ETSI TS 119 432) have to be implemented by Wallet Providers independently, although some requirements are common and could potentially rely on a common specification (e.g. for core functionality such as display screen rendering).  </p>
+<p>There may be further limitations or business needs for improving TS12; identifying them is one of the goals of the Topic AA RR discussion process.</p>
 <p>To conclude, the following questions arise as part of the discussion:</p>
-<p><strong>QUESTION 3</strong>: What are identified limitations of TS12?</p>
-<p><strong>QUESTION 4</strong>: What improvement and business needs should be addressed by a future version, or a successor of TS12?</p>
-<h3 id="53-feedback-from-lsp-and-ts12-implementers">5.3 Feedback from LSP and TS12 implementers<a class="headerlink" href="#53-feedback-from-lsp-and-ts12-implementers" title="Link to this section">&para;</a></h3>
-<p>The two Large Scale Pilot consortiums, WeBuild and Aptitude, are currently experimenting with [TS12] implementations and aim at carrying out their test of wallet-based SCA (as well as payment initiation). Their experience is crucial to the discussion in the context of limitations and needs related to [TS12] development.</p>
-<p>The experience from the LSPs at least partially resulted in development of [PaSO] specification, delivered by Aptitude consortium (see the next section).</p>
-<p>There might be more limitations or business needs for TS12 improvements; identification of them is one of the goals of the Topic AA RR discussion process.</p>
+<p><strong>QUESTION 3</strong>: What are the identified limitations of TS12?</p>
+<p><strong>QUESTION 4</strong>: What improvements and business needs should be addressed by a future version, or a successor of TS12?</p>
+<p><em>(Update after the Cooperation Group Meetings:)</em></p>
+<p>Following the discussion, the key issue identified is the lack of "fraud/risk signals" from the client side (User device) in the SCA process with a Wallet Unit. These signals refer to information about the device security posture such as jailbreaking, rooting and malware detection, operating system version and vulnerabilities (refer to <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/discussion-topics/t-support-and-maintenance-by-the-wallet-provider.md#332-security-posture-of-wallet-instance">Topic T Discussion Paper</a> section 3.3.2 for more examples). ARF and [TS12] do not envisage the delivery of such signals to Relying Parties (PSPs in this case), as this is outside the legal frames set by eIDAS (and GDPR). At the same time, there is no way to fully compensate for it with information from other channels. As a consequence, this may entail frequent step up authentications (additional authentication, via other means or channels), for all SCA transactions with the Wallet in the worst case. This may impact the user experience (UX) and the adoption of Wallets. Although this could be solved at the technical level (e.g. [PaSO] provides a proposal), the legal aspects have to be clarified.</p>
+<p>Other expectations for the evolution of ARF and related specifications are:
+- Tiering of Wallet Unit's processing, which means different transaction processing requirements (e.g. with respect to User message rendering or the scope  of risk signals), depending on the type or risk level of a transaction.
+- Standardisation of Wallet Providers’ monitoring of Wallet Solutions and Units in the field – set of information/risk signals, frequency of verification, assessment criteria, in order to harmonise Wallet Unit revocation decisions.
+- Strictet “access control” to SCA attestations in Wallet Units - verification of Attestation Providers (at issuance time) and Relying Parties (at SCA presentation) by Wallet Units. This aims to make sure that only entitled Wallet-Relying Parties issue or verify SCA attestations.
+- Support for new use cases (new transaction types) without the need to update [TS12] or to hardcode them in the Wallet Solutions.</p>
+<h3 id="53-feedback-from-lsps-and-ts12-implementers">5.3 Feedback from LSPs and TS12 Implementers<a class="headerlink" href="#53-feedback-from-lsps-and-ts12-implementers" title="Link to this section">&para;</a></h3>
+<p>The two Large Scale Pilot consortiums, WeBuild and Aptitude, are currently experimenting with [TS12] implementations and aim to carry out their tests of wallet-based SCA (as well as payment initiation). Their experience is crucial to the discussion in the context of limitations and needs related to [TS12] development.</p>
+<p>The experience from the LSPs at least partially resulted in the development of the [PaSO] specification, delivered by Aptitude consortium (see the next section).</p>
+<p>There may be further limitations or business needs for [TS12] improvements; identifying them is one of the goals of the Topic AA RR discussion process.</p>
 <p>To conclude, the following questions arise as part of the discussion:</p>
-<p><strong>QUESTION 5</strong>: What experience with TS12 and wallet-based SCA (and payment initiation relevant to [TS12]) are drawn from the Large Scale Pilots?</p>
-<p><strong>QUESTION 6</strong>: What experience from TS12 implementation the Member States and other stakeholders have?</p>
+<p><strong>QUESTION 5</strong>: What experience with [TS12] and wallet-based SCA (and payment initiation relevant to [TS12]) has been drawn from the Large Scale Pilots?</p>
+<p><strong>QUESTION 6</strong>: What experience from [TS12] implementation do the Member States and other stakeholders have?</p>
+<p><em>(Update after the Cooperation Group Meetings:)</em></p>
+<p>See Section 5.2 for conclusions.</p>
 <h3 id="54-standardisation-initiatives">5.4 Standardisation Initiatives<a class="headerlink" href="#54-standardisation-initiatives" title="Link to this section">&para;</a></h3>
-<p>There are standardisation initiatives related to payment initiation and authentication, that may be relevant for this discussion and the future of [TS12]:</p>
+<p>There are standardisation initiatives related to payment initiation and authentication, that may be relevant to this discussion and the future of [TS12]:</p>
 <ul>
-<li>[PaSO] (Payment and SCA for OpenID) </li>
+<li>[PaSO] (Payments and SCA for OpenID) </li>
 <li>[DPC] (EMV Digital Payment Credentials)</li>
 <li>[SPC] (W3C Secure Payment Confirmation)</li>
 </ul>
-<p>[PaSO] is a specification developed by Aptitude basing on the implementation experience. It is based on [TS12] but it splits it into several pieces, extends and improves it. 
+<p>[PaSO] is a specification developed by Aptitude based on implementation experience. It is based on [TS12] but it splits it into several parts, extends and improves it. 
 The main changes compared to [TS12] are: 
-- universal core engine, that provides fully dynamic messages rendering option
-- extended proof package and more extensive logging for strengthened evidence
-- additional policy requirements for Relying Parties, to ensure proper proof package preparation<br />
-- introduction of a new role - the "Authorising Party", that is between a Wallet Relying Party verifying an SCA Attestation (eg. merchant) and a PSP/bank liable for SCA
+- universal core engine, that provides fully dynamic message rendering option,
+- extended proof package and more extensive logging for strengthened evidence,
+- additional policy requirements for Relying Parties, to ensure proper proof package preparation , 
+- introduction of a new role - the "Authorising Party", which sits between a Wallet Relying Party verifying an SCA Attestation (e.g. merchant) and a the PSP/bank liable for SCA,
 - it supports payment initiation (Merchant Initiated Transaction scenario),
-- it is extensible - allows for adding new transactional data types with no need to modify Wallet's logic thanks to the core engine<br />
-[PaSO] seems to be more complex in implementation by Wallet Providers, but gives more flexibility and is future-proof.  </p>
-<p>[DPC] is a fresh initiative of EMVCo, the first draft has just been published in May 2026. It contains a rulebook for SCA Attestations called Digital Payment Credentials, as well as additional specifications or policy requirements for the SCA process flow to ensure proper proof package preparation and create trust. Similarly to [PaSO], it envisions an additional role of the "Verifier" analogical to PaSO's Authorising Party. Although the concept is universal, the specification focuses on card payments.</p>
-<p>[SPC] is a specification being developed by W3C, still in "draft" status. It provides a web API specification for payment authentication. It extends the WebAuthn API to provide a streamlined, secure and compliant with PSD2 (dynamic linking) payment authentication with FIDO2 authenticators. [SPC] is not yet supported by all of the (main) browsers, and its use in the field is marginal.</p>
+- it is extensible - it allows new transactional data types to be added without the to modify the Wallet's logic, thanks to the core engine, 
+- [PaSO] seems to be more complex for Wallet Providers to implement, but gives more flexibility and is "future-proof".  </p>
+<p>[DPC] is a recent initiative of EMVCo; the first draft was published in May 2026. It contains a rulebook for SCA Attestations called Digital Payment Credentials, as well as additional specifications or policy requirements for the SCA process flow to ensure proper proof package preparation and create trust. Similarly to [PaSO], it envisages an additional role, the "Verifier", analogous to PaSO's "Authorising Party". Although the DPC concept is universal, the specification focuses on card payments.</p>
+<p>[SPC] is a specification being developed by W3C, still in "draft" status. It provides a web API specification for payment authentication. It extends the WebAuthn API to provide streamlined, secure and PSD2-compliant (dynamic linking) payment authentication with FIDO2 authenticators. [SPC] is not yet supported by all (main) browsers, and its use in the field is marginal.</p>
 <p>To conclude, the following questions arise as part of the discussion:</p>
 <p><strong>QUESTION 7</strong>: Are there any other standardisation initiatives worth looking at at this time?</p>
 <p><strong>QUESTION 8</strong>: Is there an impact from these standardisation initiatives to wallet-based SCA concept and [TS12] implementation? </p>
 <p><strong>QUESTION 9</strong>: Is there a need to coordinate efforts or align [TS12] development with these other initiatives? If so, in what scope? </p>
+<p><em>(Update after the Cooperation Group Meetings:)</em></p>
+<p>The outcome of the discussion is that the [TS12] specification requires an update to address market needs, as presented in Section 5.2. [TS12] may take inspiration from, reuse some content or reference the [PaSO] specification. </p>
 <h3 id="55-impact-of-psr">5.5 Impact of PSR<a class="headerlink" href="#55-impact-of-psr" title="Link to this section">&para;</a></h3>
-<p>The upcoming PSR (see Section 3.3) does not fundamentally change the wallet-based SCA concept and [TS12]. However a detailed assessment of [TS12] against PSR requirements would be desirable after adoption of the PSR. 
-According to the current PSR text ([PSR Provisional Agreement]), the Wallet Providers and SCA solution implementers (PSPs/banks and their providers) may need to take into account requirements related e.g. to mobile application activation, display and accessibility, liability and outsourcing aspects (wallet as an SCA means delivered by an external "technical service provider").</p>
-<p>To conclude, the following question is to be answered along the discussion:</p>
-<p><strong>QUESTION 10</strong>: What is the impact of PSR to the ARF concept, HLRs and [TS12]? Are changes required based on it? </p>
+<p>The upcoming PSR should not fundamentally change the wallet-based SCA concept and [TS12]. However a detailed assessment of [TS12] against PSR requirements would be desirable after the adoption of the PSR. 
+According to the current PSR text ([PSR Provisional Agreement]), Wallet Providers and SCA solution implementers (PSPs/banks and their providers) may need to take into account requirements related e.g. to mobile application activation, display and accessibility, liability and outsourcing aspects (the Wallet as a means of SCA delivered by an external "technical service provider").</p>
+<p>To conclude, the following question is to be answered during the discussion:</p>
+<p><strong>QUESTION 10</strong>: What is the impact of PSR to the ARF concept, HLRs and [TS12]? Are any changes required as a result? </p>
+<p><em>(Update after the Cooperation Group Meetings:)</em></p>
+<p>The conclusion from the discussion is that [PSR Provisional Agreement] does not directly impact ARF or [TS12]. At the same time, eIDAS, ARF and PSR (and the related RTS) should be aligned in reference to application of SCA, in particular fraud signals, transaction risk monitoring, and outsourcing aspects. </p>
 <h2 id="6-proposals-of-changes-to-hlrs">6 Proposals of Changes to HLRs<a class="headerlink" href="#6-proposals-of-changes-to-hlrs" title="Link to this section">&para;</a></h2>
-<p>There are no amendment proposals at this stage. The changes will be (possibly) proposed as the outcome of the renewed discussion process. </p>
+<p>As the outcome of the discussion, the following changes to HLRs are proposed:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Index</strong></th>
+<th><strong>Requirement specification</strong></th>
+<th><strong>Proposal</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SUA_01</td>
+<td>A Wallet Unit SHALL be able to process the transactional data included in a presentation request for the SUA attestation(s) specified in <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a>, according to all requirements in that Technical Specification. <em>Note: Technical Specification 12 <del>specifies</del> <strong>refers to the presentation of</strong> a SUA attestation intended for performing SCA <strong>,</strong> as specified in the PSD2 Regulation. The related Rulebook is called "SCA Attestation Rulebook".</em></td>
+<td>Keep with the proposed change</td>
+</tr>
+<tr>
+<td><strong>SUA_01a</strong></td>
+<td><strong>A Scheme Provider that delivers a SUA Attestation Rulebook as specified in SUA_01, it SHALL ensure that this Rulebook is compliant with <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a>. <em>Note: <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a> contains some requirements related to the attestation itself.</em></strong></td>
+<td>New requirement</td>
+</tr>
+<tr>
+<td>SUA_02</td>
+<td>Scheme Providers MAY specify Attestation Rulebooks (see [Topic 12]) <del>and associated technical specifications</del> for SUA attestations other <del>that</del> <strong>than</strong> the ones <del>specified</del> mentioned in <strong>SUA_01</strong> <del><a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a>)</del>. The Attestation Rulebook SHALL <strong>indicate a</strong> <del>or the</del> technical specification <del>of such of a SUA attestation SHALL specify</del> <strong>that specifies</strong> the syntax and semantics of the transactional data associated with that attestation.</td>
+<td>Keep with the proposed change</td>
+</tr>
+<tr>
+<td>SUA_02a</td>
+<td>The technical specification associated with a given SUA attestation SHALL specify all necessary requirements for Wallet Units to process transactional data intended for this SUA attestation, at least regarding a) rendering and displaying the data to the User when obtaining approval for presentation, b) processing (e.g., hashing) the data for inclusion in the device binding signature, and c) the scope of information to be logged about a SUA attestation presentation transaction by a Wallet Unit.</td>
+<td>Keep as-is</td>
+</tr>
+<tr>
+<td>SUA_03</td>
+<td>The Attestation Provider of a SUA attestation <del>other than the one(s) mentioned <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a></del> SHALL NOT issue such an attestation to a Wallet Unit that does not comply with all relevant requirements in the SUA Attestation Rulebook and the technical specification for that attestation.</td>
+<td>Keep with the proposed change</td>
+</tr>
+<tr>
+<td>SUA_04</td>
+<td>In the response to a presentation request for a SUA attestation that includes transactional data, a Wallet Unit SHALL include (a representation of) that data, according to requirements included in the associated technical specification <del>or Attestation Rulebook or in information provided to the Wallet Unit in the presentation request. In the latter case, the</del> The rules <strong>on how</strong> to interpret such information SHALL be included in the associated technical specification or Attestation Rulebook. <em>Note: This requirement, as well as SUA_05, only applies if <del>the</del> <strong>a</strong> requested SUA attestation is present <del>on</del> <strong>in</strong> the Wallet Unit and if the User consents to signing the transactional data and presenting the requested attributes <strong>from the SUA attestation</strong>.</em></td>
+<td>Keep with the proposed change</td>
+</tr>
+<tr>
+<td>SUA_05</td>
+<td>The Wallet Unit SHALL include (a representation of) the transactional data received in a presentation request in the signature creation process used for device binding, using the private key of the requested SUA attestation and the mechanisms specified for key binding in <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/9" title="SD-JWT-based Verifiable Credentials (SD-JWT VC).">SD-JWT VC</a> or mdoc authentication in <a href="https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/84" title="ISO/IEC 18013-5, Personal identification - ISO-compliant driving licence - Part 5: Mobile driving licence (mDL) application">ISO/IEC 18013-5</a>, as applicable. For this process, the Wallet Unit SHALL comply with the applicable requirements in the technical specification and the Attestation Rulebook for the requested SUA attestation, see SUA_01 or SUA_02. <em>Note: a) The resulting signature value constitutes a proof of transaction. This signature value, possibly in combination with other protocols items, fulfils the requirements for the authentication code required in <a href="http://data.europa.eu/eli/dir/2015/2366/oj" title="Directive (EU) 2015/2366 of the European Parliament and of the Council on payment services in the internal market (PSD2)">PSD2</a>. b) See also requirement OIA_02 in [Topic 1].</em></td>
+<td>Keep as-is</td>
+</tr>
+<tr>
+<td>SUA_06</td>
+<td>The Wallet Unit SHALL render or adapt the dialogue message(s) displayed to the User (like font size and colour, background colour, text position, labels in the buttons to "approve" or "reject" a transaction), according to requirements in <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a>.</td>
+<td>Keep as-is</td>
+</tr>
+<tr>
+<td>SUA_07</td>
+<td>Upon receiving a presentation request with transactional data, the Wallet Unit SHALL validate if the transactional data is intended for the given attestation and that the transactional data conforms to the related technical specification and/or Attestation Rulebook. In case the validation result is positive, the Wallet Unit SHALL process the transactional data in compliance with the related technical specification.</td>
+<td>Keep as-is</td>
+</tr>
+<tr>
+<td><strong>SUA_08</strong></td>
+<td><strong>Upon receiving a presentation request related to a SUA attestation indicated in SUA_01, the Wallet Unit SHALL validate whether the requesting Relying Party is permitted to make such a request for the given attestation, if <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a> or another common technical specification accepted by the Cooperation Group enables this. <em>Note: Such a specification could be an extension of the generic Embedded Disclosure Policy mechanism.</em></strong></td>
+<td>New requirement</td>
+</tr>
+<tr>
+<td><strong>SUA_09</strong></td>
+<td><strong>Upon receiving a presentation request related to a SUA attestation indicated in SUA_01, the Wallet Unit SHALL make risk signals available to the requesting Relying Party if allowed by law and if <a href="../../technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet/">Technical Specification 12</a> or another common technical specification accepted by the Cooperation Group enables this. <em>Note: PSD2 and the PSR proposal oblige Payment Service Providers to monitor and assess risk for each payment transaction; collecting risk signals from the User's device is key and a market standard.</em></strong></td>
+<td>New requirement</td>
+</tr>
+<tr>
+<td>ISSU_33b​</td>
+<td>A Wallet Provider SHALL ensure that its Wallet Units support all attestations conforming to attestation schemes registered in the catalogue of schemes for the attestation of attributes established by the Commission pursuant to Article 8 of Commission Implementing Regulation (EU) 2025/1569, where such attestations use a format and issuance protocol supported by Wallet Units pursuant to Commission Implementing Regulations (EU) 2024/2977, 2024/2979 and 2024/2982.​</td>
+<td>Keep as-is</td>
+</tr>
+<tr>
+<td>ARB_22</td>
+<td>The Scheme Provider for an Attestation Rulebook SHALL specify all technical details necessary to ensure interoperability, security, <del>and</del> privacy of that attestation, <strong>and proper processing of a presentation request</strong>. <em>Note: An Attestation Rulebook may also specify requirements regarding how the Wallet Unit must display the attestation and the attributes in it to the User, <strong>or how to process transactional data, if involved (see [Topic 20])</strong>.</em></td>
+<td>Keep with the proposed change</td>
+</tr>
+<tr>
+<td><strong>WPSM_05</strong></td>
+<td><strong>A Wallet Provider SHALL perform activities defined in WPSM_01, WPSM_02, WPSM_03 and WPSM_04 according to a common technical specification if such a specification is available and accepted by the Cooperation Group. <em>Note: See the note in SUA_09. Wallet Solution and Wallet Unit status is one of the important risk assessment factors for Relying Parties, in particular PSPs. This is therefore desirable to have harmonised policies of Wallet Providers related to Wallet Units security posture monitoring and revocations across the EU, to simplify and unify PSPs' risk assessment procedures, without differences related to the Wallet Unit's origin.</em></strong></td>
+<td>New requirement</td>
+</tr>
+</tbody>
+</table>
 <h2 id="7-additions-and-changes-to-the-arf">7 Additions and Changes to the ARF<a class="headerlink" href="#7-additions-and-changes-to-the-arf" title="Link to this section">&para;</a></h2>
-<p>There are no proposals at this stage. The changes to ARF will be (possibly) proposed as the outcome of the discussion process.</p>
-<p>At the same time, there are the following aspects should be considered as potentially relevant: 
-- accessibility in wallet-based SCA - to define how the dialogue messages shall meet accessibility rules, which were discussed in [Topic Q] Discussion Paper
-- the fraud signals issue, as presented in section 5.2, was discussed in detail in the context of [Topic T] - Support and maintenance by the Wallet Provider. 
-- following the outcome of the Topic AA RR discussion, the transaction log content may be extended, and thus may impact [TS10] specification. </p>
+<p>Following the discussion outcome and changes to HLRs in Section 6, subsequent modifications in the ARF main text may be introduced.</p>
+<p>In addition, the following aspects will be revised: 
+- Accessibility in wallet-based SCA - to define how the dialogue messages shall meet accessibility rules, which were discussed in [Topic Q] Discussion Paper;
+- The transaction log content alignment with the modified HLRs (which may thus impact the [TS10] specification). </p>
 <h2 id="8-references">8 References<a class="headerlink" href="#8-references" title="Link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -4408,14 +4551,6 @@ According to the current PSR text ([PSR Provisional Agreement]), the Wallet Prov
 <td><a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/annexes/annex-2/annex-2.02-high-level-requirements-by-topic.md#a2320-topic-20---strong-user-authentication-for-electronic-payments">ARF Annex 2 Topic 20 - Strong User authentication for electronic payments</a></td>
 </tr>
 <tr>
-<td>[Topic Q]</td>
-<td><a href="https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/discussion-topics/q-interface-user-wallet-instance.md">Topic Q - Interface between the User and the Wallet Instance</a></td>
-</tr>
-<tr>
-<td>[RiskRegister]</td>
-<td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402981#anx_I">Annex 1 to the Commission Implementing Regulation laying down rules for the application of Regulation (EU) No 910/2014 of the European Parliament and of the Council as regards the certification of the European Digital Identity Wallets, European Commission, October 2024, draft</a></td>
-</tr>
-<tr>
 <td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183" title="Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the">European Digital Identity Regulation</a></td>
 <td><a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng">Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework</a></td>
 </tr>
@@ -4425,7 +4560,11 @@ According to the current PSR text ([PSR Provisional Agreement]), the Wallet Prov
 </tr>
 <tr>
 <td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402981" title="Commission Implementing Regulation (EU) 2024/2981 of 28 November 2024 laying down rules for the application of Regulation (EU) No 910/2014 of the European">CIR 2024/2981</a></td>
-<td><a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj/eng">Commission Implementing Regulation (EU) 2024/2979 of 28 November 2024 laying down rules for the application of Regulation (EU) No 910/2014 of the European Parliament and the Council as regards the certification of European Digital Identity Wallets</a></td>
+<td><a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2981/oj/eng">Commission Implementing Regulation (EU) 2024/2981 of 28 November 2024 laying down rules for the application of Regulation (EU) No 910/2014 of the European Parliament and the Council as regards the certification of European Digital Identity Wallets</a></td>
+</tr>
+<tr>
+<td>[RiskRegister]</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402981#anx_I">Annex 1 to the Commission Implementing Regulation laying down rules for the application of Regulation (EU) No 910/2014 of the European Parliament and of the Council as regards the certification of the European Digital Identity Wallets, European Commission, October 2024, draft</a></td>
 </tr>
 <tr>
 <td>[OID4VP]</td>
@@ -4498,7 +4637,7 @@ According to the current PSR text ([PSR Provisional Agreement]), the Wallet Prov
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago"><span class="timeago" datetime="2026-09-30T05:30:36+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-09-30</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago"><span class="timeago" datetime="2026-11-26T14:21:28+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-11-26</span>
   </span>
 
     

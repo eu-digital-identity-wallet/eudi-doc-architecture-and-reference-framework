@@ -2,14 +2,14 @@
   {
     "version": "opic_AA_rr_paper_v0.8",
     "title": "opic_AA_rr_paper_v0.8",
-    "aliases": [
-      "latest"
-    ]
+    "aliases": []
   },
   {
     "version": "3.0.0",
     "title": "3.0.0",
-    "aliases": []
+    "aliases": [
+      "latest"
+    ]
   },
   {
     "version": "2.9.0",
