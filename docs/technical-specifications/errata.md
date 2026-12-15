@@ -1,10 +1,10 @@
 # Errata to standards and technical specifications
 
-Date: 2026-12-10
+Date: 2026-12-15
 
 An erratum addresses an issue found in a published standard, technical specification or Commission Implementing Regulation (CIR) that the EUDI Wallet relies on, such as an inconsistency, an ambiguous requirement or an outdated reference. It tells implementers how to read the affected text until the responsible body publishes a permanent fix.
 
-This document lists the 17 errata that the European Commission has published. For each erratum, it gives an overview of the issue and the erratum itself. The heading of each erratum links to its entry in the [Public Errata Registry](https://github.com/orgs/eu-digital-identity-wallet/projects/67), which also gives the affected version, the permanent fix and the status of the erratum.
+This document lists the errata that the European Commission has published. For each erratum, it gives an overview of the issue and the erratum itself. The heading of each erratum links to its entry in the [Public Errata Registry](https://github.com/orgs/eu-digital-identity-wallet/projects/67), which also gives the affected version, the permanent fix and the status of the erratum.
 
 The errata are grouped by the standard or regulation they apply to. An erratum that applies to more than one is listed under the first one named in its title.
 
@@ -13,6 +13,7 @@ The errata are grouped by the standard or regulation they apply to. An erratum t
 - [Derived PID and attestation types](#derived-pid-and-attestation-types)
 - [Edition of ISO/IEC 18013-5](#edition-of-isoiec-18013-5)
 - [SD-JWT version of reference \[5\]](#sd-jwt-version-of-reference-5)
+- [Edition of non-specific references](#edition-of-non-specific-references)
 - [Type Metadata and vct#integrity of SD-JWT VCs](#type-metadata-and-vctintegrity-of-sd-jwt-vcs)
 - [Key binding of SD-JWT VC EAAs](#key-binding-of-sd-jwt-vc-eaas)
 - [Public key in the cnf claim](#public-key-in-the-cnf-claim)
@@ -27,11 +28,13 @@ The errata are grouped by the standard or regulation they apply to. An erratum t
 **ETSI TS 119 472-3**
 
 - [Grant types supported by PID/EAA Providers](#grant-types-supported-by-pideaa-providers)
+- [Signed Pushed Authorization Requests](#signed-pushed-authorization-requests)
 - [Token Status List version for the status of WIAs and KAs](#token-status-list-version-for-the-status-of-wias-and-kas)
 
 **ETSI TS 119 475**
 
 - [Claim path definition](#claim-path-definition)
+- [Validation of the WRPRC](#validation-of-the-wrprc)
 - [Data model inconsistencies](#data-model-inconsistencies)
 
 **ETSI TS 119 602**
@@ -45,6 +48,10 @@ The errata are grouped by the standard or regulation they apply to. An erratum t
 **CIR (EU) 2024/2979**
 
 - [Signer of the revocation list certificate](#signer-of-the-revocation-list-certificate)
+
+**CIR (EU) 2024/2982**
+
+- [Disabling disclosure to the mediating API](#disabling-disclosure-to-the-mediating-api)
 
 ## [Derived PID and attestation types](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/684)
 
@@ -114,6 +121,44 @@ Every requirement of ETSI TS 119 472-1 that refers to reference [5] applies to I
 EUDI Wallet conformance testing applies this reading.
 
 Public entry: [eudi-doc-standards-and-technical-specifications#680](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/680)
+
+## [Edition of non-specific references](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/704)
+
+### Overview
+
+Clause 2.1 of [ETSI TS 119 472-1 v1.2.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/284), [ETSI TS 119 472-2 v1.2.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/285) and [ETSI TS 119 472-3 v1.1.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/398) says:
+
+> For non-specific references, the latest version of the referenced document (including any amendments) applies.
+
+Several normative references of these standards have no date, edition or version:
+
+| Referenced document | Referenced by | Used for |
+|---|---|---|
+| ISO/IEC 18013-5 | TS 119 472-1 [12], TS 119 472-2 [10] | mdoc namespaces, data elements, `DeviceResponse`, reader authentication |
+| ISO/IEC 23220-2 | TS 119 472-1 [13] | generic eID namespace and encoding rules |
+| ETSI TS 119 612 | TS 119 472-2 [12] | `etsi_tl` trust anchor resolution |
+| ETSI TS 119 475 | TS 119 472-2 [14], TS 119 472-3 [4] | registration certificate claims, provider identifier and entitlements |
+| ETSI TS 119 472-1 | TS 119 472-2 [5], TS 119 472-3 [3] | the attestation formats that the presentation and issuance profiles build on |
+
+The implementing regulations reference these standards at a specific version. Through the non-specific references, however, the requirements still follow whichever version of the referenced documents is current at the time. When a new version is published, the requirements change without any change to the standards or to the implementing regulations. Implementations and conformance test cases then have no fixed baseline.
+
+This is also the case for ETSI TS 119 475: CIR (EU) 2025/848 names V1.2.1 (2026-03), but TS 119 472-2 and TS 119 472-3 reference it without a version.
+
+### Erratum
+
+Until the permanent fix is published, read the non-specific references in ETSI TS 119 472-1, ETSI TS 119 472-2 and ETSI TS 119 472-3 as follows:
+
+1. **ISO/IEC 18013-5:** the 2021 edition, ISO/IEC 18013-5:2021. This is the same reading as the erratum for #3599.
+2. **ETSI TS 119 612:** V2.4.1 (2025-08).
+3. **ETSI TS 119 475:** V1.2.1 (2026-03), the version named by CIR (EU) 2025/848.
+4. **ISO/IEC 23220-2:** the 2026 edition, ISO/IEC 23220-2:2026.
+5. **ETSI TS 119 472-1:** V1.2.1 (2026-02), the version named by CIR (EU) 2024/2979.
+
+Every requirement of these standards that cites these references applies to the edition or version above, not to a later one.
+
+EUDI Wallet conformance testing applies this reading.
+
+Public entry: [eudi-doc-standards-and-technical-specifications#704](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/704)
 
 ## [Type Metadata and vct#integrity of SD-JWT VCs](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/693)
 
@@ -344,6 +389,26 @@ EUDI Wallet conformance testing applies this reading.
 
 Public entry: [eudi-doc-standards-and-technical-specifications#671](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/671)
 
+## [Signed Pushed Authorization Requests](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/703)
+
+### Overview
+
+Clause 4.4.2 of [ETSI TS 119 472-3 v1.1.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/398) profiles the Pushed Authorization Request (PAR) that a Wallet sends to a PID Provider or EAA Provider. The Wallet is authenticated by its Wallet Instance Attestation (WIA) and the proof of possession of the WIA (requirements AUTH-REQ-4.4.2-01 and AUTH-REQ-4.4.2-02).
+
+IETF RFC 9126 lets a Pushed Authorization Request carry its parameters either directly or in a signed request object (IETF RFC 9101). The clause does not say whether a Wallet may or must use a signed request object, and it does not say which key the Wallet signs it with or which key the PID/EAA Provider verifies it with.
+
+Both options are therefore allowed, but the signed one cannot be implemented in an interoperable way, and a test cannot say what a Wallet and a PID/EAA Provider are expected to do.
+
+### Erratum
+
+Until the permanent fix is published, read clause 4.4.2 as follows:
+
+> The Pushed Authorization Request must be sent and processed as described in paragraph 2.1 of RFC 9126, using the WIA and its proof of possession (AUTH-REQ-4.4.2-01 and AUTH-REQ-4.4.2-02), as the client authentication mechanism. A Wallet must not send Pushed Authorization Requests with signed request object. PID/EAA Providers must not require Pushed Authorization Request with signed request object.
+
+EUDI Wallet conformance testing applies this reading.
+
+Public entry: [eudi-doc-standards-and-technical-specifications#703](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/703)
+
 ## [Token Status List version for the status of WIAs and KAs](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/689)
 
 ### Overview
@@ -410,6 +475,44 @@ The correct JSON definition of the claim object and its path attribute is:
 ```
 
 Public entry: [eudi-doc-standards-and-technical-specifications#670](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/670)
+
+## [Validation of the WRPRC](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/705)
+
+### Overview
+
+CIR (EU) 2024/2982, as amended by CIR (EU) 2026/1731, Article 3(4), requires wallet units to authenticate and validate the wallet-relying party registration certificate (WRPRC). [ETSI TS 119 475 v1.2.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/287) specifies the content of the WRPRC, but it does not define a validation procedure. It is therefore unclear when a WRPRC is valid.
+
+Some checks are obvious, such as the signature. Others are essential for the meaning of the certificate, such as matching the relying party identifier with the wallet-relying party access certificate (WRPAC), or the role in relation to the interface. Other elements are less critical, such as a missing `privacy_policy`. Without a common reading, wallet units may apply different interpretations, which causes interoperability, security and user experience issues.
+
+### Erratum
+
+Until ETSI specifies a validation procedure, read the authentication and validation of a WRPRC as follows:
+
+1. The authentication and validation of a WRPRC shall include checks on the following:
+    - A. the structure of the WRPRC is well-formed (i.e., it is a JWT complying with RFC 7519 or a CWT complying with RFC 8392).
+    - B. the payload of the WRPRC is correctly formatted (i.e., it is a valid JSON (RFC 8259) object or CBOR (RFC 8949) object, containing the claims as specified in ETSI TS 119 475 section 5.2.4.
+    - C. the signature of the WRPRC is valid and uses an acceptable algorithm, where the acceptable algorithm is ECDSA using either NIST P-256, P-384 or P-521 as applicable curve.
+    - D. the WRPRC is not expired (per the `exp` claim in the WRPRC).
+    - E. the WRPRC is not revoked (based on the status list linked to from the WRPRC).
+    - F. the signing certificate of the WRPRC is valid, based on a full X.509 validation as defined in RFC 5280. The signing certificate or its valid signing hierarchy can be validated using a trust anchor on the WRPRC Providers LoTE  (called 'provider of wallet-relying registration certificates' in CIR 2025/848).
+    - G. one of either:
+        1. the `sub` field of the WRPRC is equal to the `organizationIdentifier` attribute - or equal to the `serialNumber` attribute of the Subject field in case of a natural person - of the WRPAC presented in the same presentation request or in the same Credential Issuer metadata.
+        2. the `intermediary.sub` of the WRPRC is equal to the `organizationIdentifier` (or as with 1. above, equal to the `serialNumber` for a natural person) attribute of the Subject field of the WRPAC presented in the same presentation request or in the same Credential Issuer metadata.
+2. Validation of a WRPRC shall furthermore include checks on the following:
+    - A. The entitlement matches (one of the) expected value(s) for the relevant interaction of usage of the WRPRC. That is:
+        - i. for a presentation interaction, any of the values defined in ETSI TS 119 475 annex A.2.
+        - ii. for a issuance interaction, any of the values defined in ETSI TS 119 475 annex A.2.2-A.2.5.
+        - iii. for a signature interaction, any of the values defined in ETSI TS 119 475 annex A.2.6, A.2.7 or A.2.10.
+        - iv. for a remote signature interaction, any of the values defined in ETSI TS 119 475 annex A.2.8 or A.2.9.
+    - B. For presentation: the WRPRC contains a `credentials` and a `purpose` element.
+    - C. For issuance: the WRPRC contains a `provides_attestations` element.
+3. The wallet shall validate that all claims of a WRPRC that are mandatory according to ETSI TS 119 475 are present and are correctly formatted, so that it can present all relevant information to the user.
+
+Note: ETSI TS 119 475 annex B contains RP attributes with an indicated multiplicity. Some of these attributes are alternatives, and presence is conditional. Wallets are not required to validate the presence and formatting of these claims. The CIR remains leading for presence of information to be made available to a user. The EC will request ETSI to change the multiplicity column of these claims to Conditional.
+
+EUDI Wallet conformance testing applies this reading.
+
+Public entry: [eudi-doc-standards-and-technical-specifications#705](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/705)
 
 ## [Data model inconsistencies](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/679)
 
@@ -534,6 +637,36 @@ Until the permanent fix is published, read EAA-6.2.10.1-06.2 as follows:
 EUDI Wallet conformance testing applies this reading.
 
 Public entry: [eudi-doc-standards-and-technical-specifications#686](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/686)
+
+## [Disabling disclosure to the mediating API](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/702)
+
+### Overview
+
+Annex II to [CIR (EU) 2024/2982](http://data.europa.eu/eli/reg_impl/2024/2982/oj), as amended by Annex XII to [CIR (EU) 2026/1731](http://data.europa.eu/eli/reg_impl/2026/1731/oj), requires a global user setting to disable the disclosure of stored attestations to the mediating API, for both API-mediated presentation profiles. The two requirements say different things about what happens when the setting disables disclosure:
+
+> ISO/IEC 18013-ADD-API-04: [...] When this setting is disabled, the EUDI Wallet shall not advertise or respond to the API-mediated presentation or issuance requests.
+>
+> OIDFVP-HAIP-ADD-API-04: [...] When this setting is set to disabled disclosure, the EUDI Wallet should subsequently enable the User to select individual attestations to be disclosed to the mediating API.
+
+[ETSI TS 119 472-2 v1.2.1](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/285) has only OIDFVP-HAIP-ADD-API-04, with the first wording. The CIR adapts it to the second wording and adds the ISO/IEC 18013-5 requirement with the first wording. The adaptations of clauses 5.4.2 and 6.5.2 of the standard were made late in the drafting, and the difference is not intentional.
+
+For an attestation that a Wallet can present with both profiles, the requirements conflict. After the User disables disclosure and then selects that attestation, the OpenID4VP requirement recommends disclosing it, while the ISO/IEC 18013-5 requirement forbids the Wallet to respond to any API-mediated request. Neither requirement matches the intended behaviour, which ARF requirements OIA_08e and OIA_08f describe in the same way for both profiles.
+
+### Erratum
+
+Until the permanent fix is published, read ISO/IEC 18013-ADD-API-04 and OIDFVP-HAIP-ADD-API-04 identically, as follows:
+
+- OIDFVP-HAIP-ADD-API-04
+
+    > The EUDI Wallet shall provide a global user setting to disable the disclosure of stored EAAs via the mediating API. When this setting is set to disable disclosure, the EUDI Wallet shall not disclose the presence of stored EAAs to the mediating API. Moreover, the EUDI Wallet should subsequently enable the User to select individual attestations to be disclosed to the mediating API.
+
+- ISO/IEC 18013-ADD-API-04
+
+    > The EUDI Wallet shall provide a global user setting to disable the disclosure of stored EAAs via the mediating API. When this setting is set to disable disclosure, the EUDI Wallet shall not disclose the presence of stored EAAs to the mediating API. Moreover, the EUDI Wallet should subsequently enable the User to select individual attestations to be disclosed to the mediating API.
+
+EUDI Wallet conformance testing applies this reading.
+
+Public entry: [eudi-doc-standards-and-technical-specifications#702](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/702)
 
 ## Notes
 
