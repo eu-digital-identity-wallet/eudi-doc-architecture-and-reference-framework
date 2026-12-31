@@ -494,7 +494,7 @@ Until ETSI specifies a validation procedure, read the authentication and validat
     - C. the signature of the WRPRC is valid and uses an acceptable algorithm, where the acceptable algorithm is ECDSA using either NIST P-256, P-384 or P-521 as applicable curve.
     - D. the WRPRC is not expired (per the `exp` claim in the WRPRC).
     - E. the WRPRC is not revoked (based on the status list linked to from the WRPRC).
-    - F. the signing certificate of the WRPRC is valid, based on a full X.509 validation as defined in RFC 5280. The signing certificate or its valid signing hierarchy can be validated using a trust anchor on the WRPRC Providers LoTE  (called 'provider of wallet-relying registration certificates' in CIR 2025/848).
+    - F. the signing certificate of the WRPRC is valid, based on a full X.509 validation as defined in RFC 5280. The signing certificate or its valid signing hierarchy can be validated using a trust anchor on the WRPRC Providers LoTE  (called 'provider of wallet-relying party registration certificates' in CIR 2025/848).
     - G. one of either:
         1. the `sub` field of the WRPRC is equal to the `organizationIdentifier` attribute - or equal to the `serialNumber` attribute of the Subject field in case of a natural person - of the WRPAC presented in the same presentation request or in the same Credential Issuer metadata.
         2. the `intermediary.sub` of the WRPRC is equal to the `organizationIdentifier` (or as with 1. above, equal to the `serialNumber` for a natural person) attribute of the Subject field of the WRPAC presented in the same presentation request or in the same Credential Issuer metadata.
