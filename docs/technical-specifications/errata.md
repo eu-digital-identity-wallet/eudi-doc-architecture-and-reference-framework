@@ -501,7 +501,7 @@ Until ETSI specifies a validation procedure, read the authentication and validat
 2. Validation of a WRPRC shall furthermore include checks on the following:
     - A. The entitlement matches (one of the) expected value(s) for the relevant interaction of usage of the WRPRC. That is:
         - i. for a presentation interaction, any of the values defined in ETSI TS 119 475 annex A.2.
-        - ii. for a issuance interaction, any of the values defined in ETSI TS 119 475 annex A.2.2-A.2.5.
+        - ii. for an issuance interaction, any of the values defined in ETSI TS 119 475 annex A.2.2-A.2.5.
         - iii. for a signature interaction, any of the values defined in ETSI TS 119 475 annex A.2.6, A.2.7 or A.2.10.
         - iv. for a remote signature interaction, any of the values defined in ETSI TS 119 475 annex A.2.8 or A.2.9.
     - B. For presentation: the WRPRC contains a `credentials` and a `purpose` element.
